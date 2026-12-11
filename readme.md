@@ -38,7 +38,6 @@
 | `audit` | 串联 design / review / test / refactor 做系统性项目巡检，默认只读 |
 | `ui-explore` | 探索并对比多种真实代码的 UI 方案，改善布局、信息组织与交互体验 |
 | `ken-commit-push` | 提交并推送代码；用户主动要求发版时，集成版本号递增、CHANGELOG/README 更新与打标签 |
-| `ken-apifox-mcp` | 调用 Apifox MCP 查询项目结构、定位接口、管理数据模型、创建/更新 HTTP 接口 |
 
 
 ### 安装全部 Skill
