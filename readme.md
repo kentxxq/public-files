@@ -31,12 +31,12 @@
 
 | Skill 名称 | 说明 |
 | --- | --- |
-| `design` | 编写和维护设计文档，记录系统架构、模块职责、数据流、业务规则和关键决策 |
-| `review` | 代码审查：检查代码与设计的一致性、性能与架构问题、代码质量与可维护性 |
-| `test` | 设计与执行测试，验证功能行为、回归情况与测试缺口 |
-| `refactor` | 在不改变外部行为的前提下重构代码，降低复杂度、去重与优化结构 |
-| `audit` | 串联 design / review / test / refactor 做系统性项目巡检，默认只读 |
-| `ui-explore` | 探索并对比多种真实代码的 UI 方案，改善布局、信息组织与交互体验 |
+| `ken-design` | 编写和维护设计文档，记录系统架构、模块职责、数据流、业务规则和关键决策 |
+| `ken-review` | 代码审查：检查代码与设计的一致性、性能与架构问题、代码质量与可维护性 |
+| `ken-test` | 设计与执行测试，验证功能行为、回归情况与测试缺口 |
+| `ken-refactor` | 在不改变外部行为的前提下重构代码，降低复杂度、去重与优化结构 |
+| `ken-audit` | 串联 `ken-design`、`ken-review`、`ken-test` 和 `ken-refactor` 做系统性项目巡检，默认只读 |
+| `ken-ui-explore` | 探索并对比多种真实代码的 UI 方案，改善布局、信息组织与交互体验 |
 | `ken-commit-push` | 提交并推送代码；用户主动要求发版时，集成版本号递增、CHANGELOG/README 更新与打标签 |
 
 
@@ -49,7 +49,7 @@ vpx skills add kentxxq/public-files
 ### 按需安装单个 Skill
 
 ```shell
-vpx skills add kentxxq/public-files --skill <skill-name>
+vpx skills add kentxxq/public-files --skill ken-review
 
 # 全局用的
 vpx skills add kentxxq/public-files -s ken-commit-push
@@ -66,5 +66,7 @@ vpx skills add kentxxq/public-files -s ken-commit-push -g -a zed
 
 ```shell
 # ai项目用的
-vpx skills add kentxxq/public-files -s design -s review -s test -s refactor -s ken-commit-push -s ui-explore -s audit
+vpx skills add kentxxq/public-files -s ken-design -s ken-review -s ken-test -s ken-refactor -s ken-commit-push -s ken-ui-explore -s ken-audit
 ```
+
+在 Codex 中可用 `$ken-技能名` 手动调用，例如 `$ken-review 帮我审查当前改动`。
