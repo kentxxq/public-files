@@ -730,6 +730,7 @@ payload:
   - DOMAIN-SUFFIX,apabi.com
   - DOMAIN-SUFFIX,apcdns.net
   - DOMAIN-SUFFIX,api.crisp.chat
+  - DOMAIN-SUFFIX,apifox.com
   - DOMAIN-SUFFIX,apigwtencent.com
   - DOMAIN-SUFFIX,apimkt.net
   - DOMAIN-SUFFIX,apk3.com
